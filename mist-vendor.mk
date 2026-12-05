@@ -1112,7 +1112,6 @@ PRODUCT_PACKAGES += \
     libhardware_legacy \
     libhdr10plus \
     libhdr_tm \
-    libhidltransport \
     libhistogram \
     libhme \
     libidl \
