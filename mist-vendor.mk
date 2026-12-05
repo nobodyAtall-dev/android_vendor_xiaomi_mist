@@ -1171,7 +1171,6 @@ PRODUCT_PACKAGES += \
     libmedia_helper \
     libmediautils_vendor \
     libmemperfd \
-    libmemunreachable \
     libmemutils \
     libmeters-ns \
     libmeters \
