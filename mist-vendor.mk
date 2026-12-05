@@ -824,7 +824,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.common-V2-ndk \
     android.hardware.audio.common-V3-ndk \
     android.hardware.audio.common@5.0 \
-    android.hardware.audio.common@7.0-enums \
     android.hardware.audio.common@7.0 \
     android.hardware.audio.core-V2-ndk \
     android.hardware.audio.core.sounddose-V1-ndk \
@@ -832,7 +831,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.effect-V2-ndk \
     android.hardware.audio.effect@7.0 \
     android.hardware.audio@7.0 \
-    android.hardware.biometrics.common-V4-ndk \
     android.hardware.biometrics.common.thread \
     android.hardware.biometrics.common.util \
     android.hardware.biometrics.fingerprint-V4-ndk \
@@ -843,7 +841,6 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio@2.0 \
     android.hardware.bluetooth.audio@2.1 \
     android.hardware.bluetooth@1.0 \
-    android.hardware.boot-V1-ndk \
     android.hardware.boot@1.0 \
     android.hardware.boot@1.1 \
     android.hardware.camera.common-V1-ndk \
@@ -921,7 +918,6 @@ PRODUCT_PACKAGES += \
     android.media.audio.common.types-V2-ndk \
     android.media.audio.common.types-V3-ndk \
     android.system.net.netd-V1-ndk \
-    android.system.suspend-V1-ndk \
     btaudio_offload_if \
     com.qti.ois.bu63169gwz \
     com.bots.node.vendortagwrite \
