@@ -990,7 +990,6 @@ PRODUCT_PACKAGES += \
     libadsprpc \
     libagm \
     libagmclient \
-    libandroid_runtime_lazy \
     libaodoptfeature \
     libapengine \
     libappclassifier \
@@ -999,7 +998,6 @@ PRODUCT_PACKAGES += \
     libar-gsl \
     libar-pal \
     libats \
-    libaudio_aidl_conversion_common_ndk \
     libaudio_log_utils \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
@@ -1031,7 +1029,6 @@ PRODUCT_PACKAGES += \
     libcamxswispiqmodule \
     libcamxswprocessalgo \
     libcamxtintlessalgo \
-    libcap \
     libcapiv2svacnnvendor \
     libcapiv2svarnnvendor \
     libcapiv2uvvendor \
@@ -1085,7 +1082,6 @@ PRODUCT_PACKAGES += \
     libgpudataproducer \
     libgralloc.qti \
     libgralloccore \
-    libgralloctypes \
     libgrallocutils \
     libgsl \
     libhdr10plus \
@@ -1142,7 +1138,6 @@ PRODUCT_PACKAGES += \
     libmcs \
     libmdmdetect \
     libmdsprpc \
-    libmedia_helper \
     libmemperfd \
     libmemutils \
     libmeters-ns \
@@ -1171,7 +1166,6 @@ PRODUCT_PACKAGES += \
     libnicm_recovery \
     libnicm_utils \
     libnicm_vh \
-    libnl \
     liboemcrypto \
     liboffscreenpoweroptfeature \
     libopencv \
@@ -1335,13 +1329,10 @@ PRODUCT_PACKAGES += \
     libthermalclient \
     libthreadutils \
     libtime_genoff \
-    libtinyalsa \
-    libtinyalsav2 \
     libtinycompress \
     libtinyxml2_1 \
     libtrustedapploader \
     libubwcp \
-    libutilscallstack \
     libvideooptfeature \
     libvideotxr \
     libvmfilexfer \
@@ -1395,7 +1386,6 @@ PRODUCT_PACKAGES += \
     qcril_client \
     qcrild_libqcrilnr \
     qcrild_libqcrilnrutils \
-    qti-audio-types-aidl-V1-ndk \
     qti.video.utils.videobufferlayout \
     qtiPeripheralMgr \
     qtiril-utils \
@@ -1413,8 +1403,6 @@ PRODUCT_PACKAGES += \
     libmctfengine_skel \
     libsw2dlut_dsp_skel \
     sensors.ssc \
-    vendor.display.config@1.0 \
-    vendor.display.config@2.0 \
     vendor.libdpmctmgr \
     vendor.libdpmfdmgr \
     vendor.libdpmframework \
@@ -1429,13 +1417,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss-service \
     vendor.qti.hardware.ListenSoundModelAidl-V1-ndk \
     vendor.qti.hardware.agm-V1-ndk \
-    vendor.qti.hardware.bluetooth.audio-V1-ndk \
-    vendor.qti.hardware.bluetooth_audio@2.0 \
-    vendor.qti.hardware.bluetooth_audio@2.1 \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
     vendor.qti.hardware.cacertaidlservice-V1-ndk \
-    vendor.qti.hardware.camera.postproc-V1-ndk \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.capabilityconfigstore-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
@@ -1457,13 +1441,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.config-V5-ndk \
     vendor.qti.hardware.display.config-V7-ndk \
     vendor.qti.hardware.display.demura-V1-ndk \
-    vendor.qti.hardware.display.mapper@2.0 \
-    vendor.qti.hardware.display.mapper@3.0 \
-    vendor.qti.hardware.display.mapper@4.0 \
-    vendor.qti.hardware.display.mapperextensions@1.0 \
-    vendor.qti.hardware.display.mapperextensions@1.1 \
-    vendor.qti.hardware.display.mapperextensions@1.2 \
-    vendor.qti.hardware.display.mapperextensions@1.3 \
     vendor.qti.hardware.display.postproc-V1-ndk \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.dsp-V1-ndk \
@@ -1491,8 +1468,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client-V1-ndk \
     vendor.qti.hardware.radio.uim_remote_server-V1-ndk \
     vendor.qti.hardware.sensorscalibrate-V1-ndk \
-    vendor.qti.hardware.servicetracker@1.0 \
-    vendor.qti.hardware.servicetracker@1.1 \
     vendor.qti.hardware.soter-V1-ndk \
     vendor.qti.hardware.vibrator.impl \
     vendor.qti.hardware.vibratorCL.impl \
@@ -1639,7 +1614,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss-service.xml \
     vendor.qti.hardware.capabilityconfigstore-service.xml \
     vendor.qti.hardware.display.allocator-service.xml \
-    vendor.qti.hardware.display.composer-service.xml \
+    vendor.qti.hardware.display.composer-service.xml_mist \
     vendor.qti.hardware.lights.service.xml \
     vendor.qti.hardware.perf2.xml \
     vendor.qti.hardware.qseecom@1.0-service.xml \
