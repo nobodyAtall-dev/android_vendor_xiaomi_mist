@@ -25990,7 +25990,8 @@ prebuilt_rfsa {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.dpm.api@1.0",
+    name: "com.qualcomm.qti.dpm.api@1.0_system_ext",
+    stem: "com.qualcomm.qti.dpm.api@1.0",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26227,7 +26228,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libdpmframework",
-                "com.qualcomm.qti.dpm.api@1.0",
+                "com.qualcomm.qti.dpm.api@1.0_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26257,7 +26258,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libdpmframework",
-                "com.qualcomm.qti.dpm.api@1.0",
+                "com.qualcomm.qti.dpm.api@1.0_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26290,7 +26291,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhardware",
                 "libhardware_legacy",
-                "com.qualcomm.qti.dpm.api@1.0",
+                "com.qualcomm.qti.dpm.api@1.0_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26320,7 +26321,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libdpmframework",
-                "com.qualcomm.qti.dpm.api@1.0",
+                "com.qualcomm.qti.dpm.api@1.0_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26472,8 +26473,8 @@ cc_prebuilt_library_shared {
                 "vendor.qti.hardware.qccvndhal@1.0",
                 "vendor.qti.hardware.qccsyshal@1.2",
                 "android.hardware.common-V2-ndk",
-                "vendor.qti.qccvndhal_aidl-V1-ndk",
-                "vendor.qti.qccsyshal_aidl-V1-ndk",
+                "vendor.qti.qccvndhal_aidl-V1-ndk_system_ext",
+                "vendor.qti.qccsyshal_aidl-V1-ndk_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26538,8 +26539,8 @@ cc_prebuilt_library_shared {
                 "vendor.qti.hardware.qccvndhal@1.0",
                 "vendor.qti.hardware.qccsyshal@1.2",
                 "android.hardware.common-V2-ndk",
-                "vendor.qti.qccvndhal_aidl-V1-ndk",
-                "vendor.qti.qccsyshal_aidl-V1-ndk",
+                "vendor.qti.qccvndhal_aidl-V1-ndk_system_ext",
+                "vendor.qti.qccsyshal_aidl-V1-ndk_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26577,8 +26578,8 @@ cc_prebuilt_library_shared {
                 "vendor.qti.hardware.qccvndhal@1.0",
                 "vendor.qti.hardware.qccsyshal@1.2",
                 "android.hardware.common-V2-ndk",
-                "vendor.qti.qccvndhal_aidl-V1-ndk",
-                "vendor.qti.qccsyshal_aidl-V1-ndk",
+                "vendor.qti.qccvndhal_aidl-V1-ndk_system_ext",
+                "vendor.qti.qccsyshal_aidl-V1-ndk_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -26592,7 +26593,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ImsRtpService-V1-ndk",
+    name: "vendor.qti.ImsRtpService-V1-ndk_system_ext",
+    stem: "vendor.qti.ImsRtpService-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26672,7 +26674,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.dpmaidlservice-V1-ndk",
+    name: "vendor.qti.hardware.dpmaidlservice-V1-ndk_system_ext",
+    stem: "vendor.qti.hardware.dpmaidlservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26947,7 +26950,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.qccsyshal_aidl-V1-ndk",
+    name: "vendor.qti.qccsyshal_aidl-V1-ndk_system_ext",
+    stem: "vendor.qti.qccsyshal_aidl-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -26994,7 +26998,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libbinder",
                 "libbinder_ndk",
-                "vendor.qti.qccsyshal_aidl-V1-ndk",
+                "vendor.qti.qccsyshal_aidl-V1-ndk_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -27008,7 +27012,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.qccvndhal_aidl-V1-ndk",
+    name: "vendor.qti.qccvndhal_aidl-V1-ndk_system_ext",
+    stem: "vendor.qti.qccvndhal_aidl-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -30803,7 +30808,7 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libcutils",
                 "libutils",
-                "com.qualcomm.qti.dpm.api@1.0",
+                "com.qualcomm.qti.dpm.api@1.0_system_ext",
                 "libc++",
                 "libc",
                 "libm",
@@ -30835,7 +30840,7 @@ cc_prebuilt_binary {
                 "libcutils",
                 "libbase",
                 "libbinder_ndk",
-                "vendor.qti.qccsyshal_aidl-V1-ndk",
+                "vendor.qti.qccsyshal_aidl-V1-ndk_system_ext",
                 "vendor.qti.qccsyshal_aidl-halimpl",
                 "libc++",
                 "libc",
@@ -30870,7 +30875,7 @@ cc_prebuilt_binary {
                 "libhardware_legacy",
                 "liblog",
                 "vendor.qti.hardware.dpmservice@1.0",
-                "vendor.qti.hardware.dpmaidlservice-V1-ndk",
+                "vendor.qti.hardware.dpmaidlservice-V1-ndk_system_ext",
                 "libavservices_minijail",
                 "libc++",
                 "libc",
