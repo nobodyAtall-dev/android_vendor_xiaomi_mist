@@ -6,7 +6,7 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth.audio-impl",
+    name: "android.hardware.bluetooth.audio-mist",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -14,7 +14,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl.so",
+                "proprietary/vendor/lib64/android.hardware.bluetooth.audio-mist.so",
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V4-ndk",
@@ -23,7 +23,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libfmq",
                 "liblog",
-                "libbluetooth_audio_session_aidl",
+                "libbluetooth_audio_session_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6289,10 +6289,10 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "android.hardware.bluetooth.audio-impl",
+                "android.hardware.bluetooth.audio-mist",
                 "libaudio_aidl_conversion_common_ndk",
                 "libaudioutils",
-                "libbluetooth_audio_session_aidl",
+                "libbluetooth_audio_session_mist",
                 "liblog",
                 "libmedia_helper",
                 "libmediautils_vendor",
@@ -6369,7 +6369,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libbluetooth_audio_session_aidl",
+    name: "libbluetooth_audio_session_mist",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6377,7 +6377,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so",
+                "proprietary/vendor/lib64/libbluetooth_audio_session_mist.so",
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V4-ndk",

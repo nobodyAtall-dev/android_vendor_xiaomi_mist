@@ -818,7 +818,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n56.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n56.bin
 
 PRODUCT_PACKAGES += \
-    android.hardware.bluetooth.audio-impl \
+    android.hardware.bluetooth.audio-mist \
     btaudio_offload_if \
     com.qti.ois.bu63169gwz \
     com.bots.node.vendortagwrite \
@@ -1004,7 +1004,7 @@ PRODUCT_PACKAGES += \
     libaudioserviceexampleimpl \
     libbatching \
     libbitmlenginev2 \
-    libbluetooth_audio_session_aidl \
+    libbluetooth_audio_session_mist \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
