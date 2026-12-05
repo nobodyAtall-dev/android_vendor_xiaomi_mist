@@ -6290,7 +6290,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hardware.bluetooth.audio-mist",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_mst",
                 "libaudioutils",
                 "libbluetooth_audio_session_mist",
                 "liblog",
@@ -23750,7 +23750,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.sensors-service.multihal",
+    name: "android.hardware.sensors-service.multihal_mist",
+    stem: "android.hardware.sensors-service.multihal",
     owner: "xiaomi",
     target: {
         android_arm64: {
@@ -26286,4 +26287,31 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudio_aidl_conversion_common_mst",
+    owner: "xiaomi",
+    strip: { none: true },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/libaudio_aidl_conversion_common_mst.so"],
+            shared_libs: [
+                "android.media.audio.common.types-V3-ndk",
+                "android.hardware.audio.common-V3-ndk",
+                "liblog",
+                "libstagefright_foundation",
+                "libutils",
+                "libbase",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
 }

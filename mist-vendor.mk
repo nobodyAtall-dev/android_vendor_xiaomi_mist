@@ -1001,6 +1001,7 @@ PRODUCT_PACKAGES += \
     libaudio_log_utils \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
+    libaudio_aidl_conversion_common_mst \
     libaudioserviceexampleimpl \
     libbatching \
     libbitmlenginev2 \
@@ -1642,7 +1643,7 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.qti \
     android.hardware.power-service \
     android.hardware.security.keymint-service-qti \
-    android.hardware.sensors-service.multihal \
+    android.hardware.sensors-service.multihal_mist \
     android.hardware.thermal-service.qti_mist \
     android.hardware.usb-service.qti \
     android.hardware.usb.gadget-service.qti \
