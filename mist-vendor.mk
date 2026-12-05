@@ -1057,8 +1057,6 @@ PRODUCT_PACKAGES += \
     libcneapiclient \
     libcneoplookup \
     libcneqmiutils \
-    libcodec2 \
-    libcodec2_aidl \
     libcodec2_hal_common \
     libcodec2_hidl_plugin \
     libcodec2_vndk \
