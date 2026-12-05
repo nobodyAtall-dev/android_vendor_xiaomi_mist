@@ -818,106 +818,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n56.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n56.bin
 
 PRODUCT_PACKAGES += \
-    android.frameworks.location.altitude-V2-ndk \
-    android.frameworks.sensorservice-V1-ndk \
-    android.frameworks.sensorservice@1.0 \
-    android.hardware.audio.common-V2-ndk \
-    android.hardware.audio.common-V3-ndk \
-    android.hardware.audio.common@5.0 \
-    android.hardware.audio.common@7.0 \
-    android.hardware.audio.core-V2-ndk \
-    android.hardware.audio.core.sounddose-V1-ndk \
-    android.hardware.audio.core.sounddose-V2-ndk \
-    android.hardware.audio.effect-V2-ndk \
-    android.hardware.audio.effect@7.0 \
-    android.hardware.audio@7.0 \
-    android.hardware.biometrics.common.thread \
-    android.hardware.biometrics.common.util \
-    android.hardware.biometrics.fingerprint-V4-ndk \
-    android.hardware.bluetooth-V1-ndk \
-    android.hardware.bluetooth.audio-V3-ndk \
-    android.hardware.bluetooth.audio-V4-ndk \
     android.hardware.bluetooth.audio-impl \
-    android.hardware.bluetooth.audio@2.0 \
-    android.hardware.bluetooth.audio@2.1 \
-    android.hardware.bluetooth@1.0 \
-    android.hardware.boot@1.0 \
-    android.hardware.boot@1.1 \
-    android.hardware.camera.common-V1-ndk \
-    android.hardware.camera.common-V2-ndk \
-    android.hardware.camera.common@1.0 \
-    android.hardware.camera.device-V1-ndk \
-    android.hardware.camera.metadata-V1-ndk \
-    android.hardware.camera.provider-V1-ndk \
-    android.hardware.common-V2-ndk \
-    android.hardware.common.fmq-V1-ndk \
-    android.hardware.gatekeeper-V1-ndk \
-    android.hardware.gnss-V4-ndk \
-    android.hardware.graphics.allocator-V1-ndk \
-    android.hardware.graphics.allocator-V2-ndk \
-    android.hardware.graphics.allocator@4.0 \
-    android.hardware.graphics.bufferqueue@2.0 \
-    android.hardware.graphics.common-V5-ndk \
-    android.hardware.graphics.common@1.0 \
-    android.hardware.graphics.common@1.1 \
-    android.hardware.graphics.common@1.2 \
-    android.hardware.graphics.composer3-V3-ndk \
-    android.hardware.graphics.mapper@2.0 \
-    android.hardware.graphics.mapper@2.1 \
-    android.hardware.graphics.mapper@3.0 \
-    android.hardware.graphics.mapper@4.0 \
-    android.hardware.health-V1-ndk \
-    android.hardware.health-V3-ndk \
-    android.hardware.health@1.0 \
-    android.hardware.health@2.0 \
-    android.hardware.health@2.1 \
-    android.hardware.keymaster-V4-ndk \
-    android.hardware.keymaster@3.0 \
-    android.hardware.keymaster@4.0 \
-    android.hardware.keymaster@4.1 \
-    android.hardware.light-V2-ndk \
-    android.hardware.media.bufferpool2-V2-ndk \
-    android.hardware.media.bufferpool@2.0 \
-    android.hardware.media.c2-V1-ndk \
-    android.hardware.memtrack-V1-ndk \
-    android.hardware.power-V5-ndk \
-    android.hardware.radio-V3-ndk \
-    android.hardware.radio.config-V3-ndk \
-    android.hardware.radio.data-V3-ndk \
-    android.hardware.radio.messaging-V3-ndk \
-    android.hardware.radio.modem-V3-ndk \
-    android.hardware.radio.network-V3-ndk \
-    android.hardware.radio.sap-V1-ndk \
-    android.hardware.radio.sim-V3-ndk \
-    android.hardware.radio.voice-V3-ndk \
-    android.hardware.secure_element-V1-ndk \
-    android.hardware.security.keymint-V3-ndk \
-    android.hardware.security.rkp-V3-ndk \
-    android.hardware.security.secureclock-V1-ndk \
-    android.hardware.security.sharedsecret-V1-ndk \
-    android.hardware.sensors-V2-ndk \
-    android.hardware.sensors@1.0 \
-    android.hardware.sensors@2.0-ScopedWakelock \
-    android.hardware.sensors@2.0 \
-    android.hardware.sensors@2.1 \
-    android.hardware.thermal-V1-ndk \
-    android.hardware.thermal-V2-ndk \
-    android.hardware.thermal@1.0 \
-    android.hardware.thermal@2.0 \
-    android.hardware.usb-V1-ndk \
-    android.hardware.usb.gadget-V1-ndk \
-    android.hardware.usb.gadget@1.0 \
-    android.hardware.usb.gadget@1.1 \
-    android.hardware.vibrator-V2-ndk \
-    android.hardware.wifi.common-V1-ndk \
-    android.hardware.wifi.hostapd-V2-ndk \
-    android.hardware.wifi.supplicant-V3-ndk \
     android.hidl.allocator@1.0 \
     android.hidl.memory@1.0 \
     android.hidl.safe_union@1.0 \
     android.media.audio.common.types-V2-ndk \
     android.media.audio.common.types-V3-ndk \
-    android.system.net.netd-V1-ndk \
     btaudio_offload_if \
     com.qti.ois.bu63169gwz \
     com.bots.node.vendortagwrite \
