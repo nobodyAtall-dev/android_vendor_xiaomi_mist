@@ -988,16 +988,16 @@ PRODUCT_PACKAGES += \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
-    libagm \
-    libagmclient \
+    libagm_mist \
+    libagmclient_mist \
     libaodoptfeature \
     libapengine \
     libappclassifier \
-    libar-acdb \
-    libar-gpr \
-    libar-gsl \
-    libar-pal \
-    libats \
+    libar-acdb_mist \
+    libar-gpr_mist \
+    libar-gsl_mist \
+    libar-pal_mist \
+    libats_mist \
     libaudio_log_utils \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
@@ -1038,7 +1038,7 @@ PRODUCT_PACKAGES += \
     libcdsprpc \
     libchilog \
     libclang_rt.ubsan_standalone-aarch64-android \
-    libcld80211 \
+    libcld80211_mist \
     libcne \
     libcneapiclient \
     libcneoplookup \
@@ -1052,14 +1052,14 @@ PRODUCT_PACKAGES += \
     libdiag \
     libdigital-dimming \
     libdisp-aba \
-    libdisplayconfig.qti \
-    libdisplaydebug \
+    libdisplayconfig.qti_mist \
+    libdisplaydebug_mist \
     libdisplayqos \
     libdisplayskuutils \
     libdpps \
     libdrmfs \
     libdrmtime \
-    libdrmutils \
+    libdrmutils_mist \
     libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
@@ -1078,15 +1078,15 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
-    libgpu_tonemapper \
+    libgpu_tonemapper_mist \
     libgpudataproducer \
-    libgralloc.qti \
-    libgralloccore \
-    libgrallocutils \
+    libgralloc.qti_mist \
+    libgralloccore_mist \
+    libgrallocutils_mist \
     libgsl \
     libhdr10plus \
     libhdr_tm \
-    libhistogram \
+    libhistogram_mist \
     libhme \
     libidl \
     libintervmipc \
@@ -1132,8 +1132,8 @@ PRODUCT_PACKAGES += \
     liblowi_common \
     liblowi_wifihal \
     liblqe \
-    liblx-ar_util \
-    liblx-osal \
+    liblx-ar_util_mist \
+    liblx-osal_mist \
     libmapperutils \
     libmcs \
     libmdmdetect \
@@ -1173,7 +1173,7 @@ PRODUCT_PACKAGES += \
     libops \
     libos \
     libpal_net_if \
-    libpalclient \
+    libpalclient_mist \
     libpdmapper \
     libpdnotifier \
     libperfconfig \
@@ -1227,13 +1227,13 @@ PRODUCT_PACKAGES += \
     libqcrildataaidl \
     libqcrildatactl \
     libqcrildataqos \
-    libqdMetaData \
+    libqdMetaData_mist \
     libqdcm-algo \
     libqdcm-json-mode-parser \
     libqdcm-mode-parser \
     libqdi \
     libqdpr \
-    libqdutils \
+    libqdutils_mist \
     libqesdk2_0 \
     libqesdk_manager \
     libqesdoem_query_sys \
@@ -1252,7 +1252,7 @@ PRODUCT_PACKAGES += \
     libqrtr \
     libqrtrclient \
     libqseed3 \
-    libqservice \
+    libqservice_mist \
     libqsocket \
     libqspm-mem-utils-vendor \
     libqti-appclassifier \
@@ -1280,21 +1280,21 @@ PRODUCT_PACKAGES += \
     libril-qc-ltedirectdisc \
     libril-qc-radioconfig \
     librilqmimiscservices \
-    librmnetctl \
+    librmnetctl_mist \
     librpmb \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
-    libsdedrm \
+    libsdedrm_mist \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
-    libsdmcore \
+    libsdmcore_mist \
     libsdmdal \
     libsdmextension \
-    libsdmutils \
+    libsdmutils_mist \
     libsdsprpc \
     libseclog \
     libsensorcal \
@@ -1636,23 +1636,23 @@ PRODUCT_PACKAGES += \
     engine-service \
     android.hardware.biometrics.fingerprint-service.odm \
     android.hardware.bluetooth@aidl-service-qti \
-    android.hardware.boot-service.qti \
+    android.hardware.boot-service.qti_mist \
     android.hardware.gatekeeper-service-qti \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.health-service.qti \
     android.hardware.power-service \
     android.hardware.security.keymint-service-qti \
     android.hardware.sensors-service.multihal \
-    android.hardware.thermal-service.qti \
+    android.hardware.thermal-service.qti_mist \
     android.hardware.usb-service.qti \
     android.hardware.usb.gadget-service.qti \
     audiohalservice.qti \
     qcrilNrd \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.hardware.capabilityconfigstore-service \
-    vendor.qti.hardware.display.allocator-service \
+    vendor.qti.hardware.display.allocator-service_mist \
     vendor.qti.hardware.display.color-service \
-    vendor.qti.hardware.display.composer-service \
+    vendor.qti.hardware.display.composer-service_mist \
     vendor.qti.hardware.lights.service \
     vendor.qti.hardware.memtrack-service \
     vendor.qti.hardware.perf2-hal-service \
