@@ -819,11 +819,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl \
-    android.hidl.allocator@1.0 \
-    android.hidl.memory@1.0 \
-    android.hidl.safe_union@1.0 \
-    android.media.audio.common.types-V2-ndk \
-    android.media.audio.common.types-V3-ndk \
     btaudio_offload_if \
     com.qti.ois.bu63169gwz \
     com.bots.node.vendortagwrite \
@@ -890,7 +885,6 @@ PRODUCT_PACKAGES += \
     libdepthmapwrapper_secure \
     camx.device-impl \
     camx.provider-impl \
-    com.dsi.ant@1.0 \
     com.qti.chiusecaseselector \
     com.qti.feature2.anchorsync \
     com.qti.feature2.demux \
@@ -988,7 +982,6 @@ PRODUCT_PACKAGES += \
     libQtiRilLoadable \
     libQtiSocket \
     libWlanServiceJni \
-    libaconfig_storage_read_api_cc \
     libadm \
     libadreno_app_profiles \
     libadreno_compiler_cl \
@@ -1008,12 +1001,9 @@ PRODUCT_PACKAGES += \
     libats \
     libaudio_aidl_conversion_common_ndk \
     libaudio_log_utils \
-    libaudioaidlcommon \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
-    libaudioroute \
     libaudioserviceexampleimpl \
-    libaudioutils \
     libbatching \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl \
@@ -1025,7 +1015,6 @@ PRODUCT_PACKAGES += \
     libbtnv \
     libc++_shared \
     libcacertclient \
-    libcamera_metadata \
     libcamerapostproc \
     libcamerapoweroptfeature \
     libcamxcommonutils \
@@ -1057,9 +1046,7 @@ PRODUCT_PACKAGES += \
     libcneapiclient \
     libcneoplookup \
     libcneqmiutils \
-    libcodec2_hal_common \
     libcodec2_hidl_plugin \
-    libcodec2_vndk \
     libcolor-default \
     libcom.qti.chinodeutils \
     libconfigdb \
@@ -1072,9 +1059,7 @@ PRODUCT_PACKAGES += \
     libdisplaydebug \
     libdisplayqos \
     libdisplayskuutils \
-    libdmabufheap \
     libdpps \
-    libdrm \
     libdrmfs \
     libdrmtime \
     libdrmutils \
@@ -1086,13 +1071,9 @@ PRODUCT_PACKAGES += \
     libembmsservice \
     libengineplugin \
     libesesbprovision \
-    libexif \
-    libexpat \
     libfastcvdsp_stub \
     libfastcvopt \
-    libflatbuffers-cpp \
     libgamepoweroptfeature \
-    libgatekeeper \
     libgdtap \
     libgeofencing \
     libgf_hal \
@@ -1107,24 +1088,20 @@ PRODUCT_PACKAGES += \
     libgralloctypes \
     libgrallocutils \
     libgsl \
-    libhardware_legacy \
     libhdr10plus \
     libhdr_tm \
     libhistogram \
     libhme \
     libidl \
     libintervmipc \
-    libion \
     libipebpsstriping \
     libizat_client_api \
     libizat_core \
     libjnihelper \
     libjpege \
     libjson \
-    libjsoncpp \
     libkcl \
     libkernelmanager \
-    libkeymaster_messages \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
@@ -1161,19 +1138,16 @@ PRODUCT_PACKAGES += \
     liblqe \
     liblx-ar_util \
     liblx-osal \
-    liblzma \
     libmapperutils \
     libmcs \
     libmdmdetect \
     libmdsprpc \
     libmedia_helper \
-    libmediautils_vendor \
     libmemperfd \
     libmemutils \
     libmeters-ns \
     libmeters \
     libmifpext_fod \
-    libminijail \
     libminkdescriptor \
     libminksocket_vendor \
     libmisight \
@@ -1188,7 +1162,6 @@ PRODUCT_PACKAGES += \
     libmmrtpencoder_vendor \
     libmpbase \
     libnbaio_mono \
-    libnetutils \
     libnicm \
     libnicm_dsi \
     libnicm_interface \
@@ -1213,8 +1186,6 @@ PRODUCT_PACKAGES += \
     libperfdb \
     libperfioctl \
     libperipheral_client \
-    libpng \
-    libpower \
     libpowercore \
     libprefapps \
     libprekill \
@@ -1334,7 +1305,6 @@ PRODUCT_PACKAGES += \
     libsdsprpc \
     libseclog \
     libsensorcal \
-    libsensorndkbridge \
     libsensorslog \
     libshsc \
     libsilkyscrolls \
@@ -1351,15 +1321,10 @@ PRODUCT_PACKAGES += \
     libsnsdiaglog \
     libsoc_helper \
     libspcom \
-    libspeexresampler \
     libspl \
-    libsqlite \
     libssc \
     libssc_default_listener \
     libssd \
-    libstagefright_aidl_bufferpool2 \
-    libstagefright_bufferpool@2.0.1 \
-    libstagefright_foundation \
     libstandbyfeature \
     libswregistrationalgo \
     libsynergy_loc_api \
@@ -1374,11 +1339,9 @@ PRODUCT_PACKAGES += \
     libtinyalsa \
     libtinyalsav2 \
     libtinycompress \
-    libtinyxml2 \
     libtinyxml2_1 \
     libtrustedapploader \
     libubwcp \
-    libunwindstack \
     libutilscallstack \
     libvideooptfeature \
     libvideotxr \
@@ -1410,7 +1373,6 @@ PRODUCT_PACKAGES += \
     libwqe \
     libxiaomi_qcril \
     libxml \
-    libxml2 \
     libxtadapter \
     qcrilInterfaces \
     qcrilIntermodulemsgs \
@@ -1452,7 +1414,6 @@ PRODUCT_PACKAGES += \
     libmctfengine_skel \
     libsw2dlut_dsp_skel \
     sensors.ssc \
-    server_configurable_flags \
     vendor.display.config@1.0 \
     vendor.display.config@2.0 \
     vendor.libdpmctmgr \
@@ -1574,7 +1535,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
     vendor.xiaomi.hardware.micharge-V2-ndk \
     vendor.xiaomi.hw.touchfeature-V1-ndk \
-    wifi_legacy \
     vendor_lib_rfsa_adsp_libdsp_streamer_binning_so \
     vendor_lib_rfsa_adsp_misound_karaoke_res_bin \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
