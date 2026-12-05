@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Morpho Image Refiner Parameters Configuration -->
+<!-- Copyright(c) 2021 Morpho China,Inc.  -->
+
+<image_refiner>
+	<!-- Please do not change the prefix Param_V4.1.1_  -->
+    <version   type="string" length="1">Param_V4.1.1_p19_front_hdr_i_international_20260608</version>
+	<camera_id type="int"    length="1">17</camera_id>
+	
+    <params>
+	
+		<iso value="60"> <!--1112压光偏暗 1117偏暗-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">130</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">150</hb_exposure>
+			<face_lb_exposure      		type="double" 	rang="[0.0,255.0]"  default="10"    length="1">130</face_lb_exposure>
+            <face_hb_exposure      		type="double" 	rang="[0.0,255.0]"  default="130"   length="1">150</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.7</face_merge_mu>
+			
+			<gamma_brighten_min_gamma   type="double"   rang="[0,1]"      default="0.45"   length="1">0.45</gamma_brighten_min_gamma>
+			<darker_gamma_min_gamma     type="double"   rang="[0,1]"      default="0.45"   length="1">0.45</darker_gamma_min_gamma>		
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_darker_gamma_min_gamma>
+			
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+		</iso>
+		
+		<iso value="100"> <!--0318人脸灰块-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.002</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.001</face_hb_contrast>
+
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="150"     length="1">150</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">170</hb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="150"    length="1">150</face_lb_exposure>
+			<face_hb_exposure      		type="double" rang="[0.0,255.0]"  default="150"    length="1">170</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.7</face_merge_mu>
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_darker_gamma_min_gamma>
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+			
+		</iso>
+		
+		<iso value="200"> <!--0318压光偏亮-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.002</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">150</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">180</hb_exposure>
+			<face_lb_exposure      		type="double" 	  rang="[0.0,255.0]"     default="10"     length="1">160</face_lb_exposure>
+            <face_hb_exposure      		type="double" 	  rang="[0.0,255.0]"     default="130"    length="1">190</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.7</face_merge_mu>
+			
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.4</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.4</face_darker_gamma_min_gamma>   
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+		</iso>
+		
+		<iso value="400">  <!--1112压光偏亮 1117后景偏亮 1122后景偏亮-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">160</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">190</hb_exposure>
+			<face_lb_exposure      		type="double" 	rang="[0.0,255.0]"  default="10"    length="1">160</face_lb_exposure>
+            <face_hb_exposure      		type="double" 	rang="[0.0,255.0]"  default="130"   length="1">190</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</face_merge_mu> <!--0.6-->
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_darker_gamma_min_gamma>   <!--0.45-->
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+		</iso>
+
+		<iso value="800"> <!--1112压光偏暗-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.003</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">160</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">190</hb_exposure>
+			<face_lb_exposure      		type="double" 	rang="[0.0,255.0]"  default="10"    length="1">180</face_lb_exposure>
+            <face_hb_exposure      		type="double" 	rang="[0.0,255.0]"  default="130"   length="1">210</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</face_merge_mu>
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_darker_gamma_min_gamma>
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+		</iso>
+
+		<iso value="1600"> <!--0313压光偏亮-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.002</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.002</face_hb_contrast>
+
+			<lb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">160</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">190</hb_exposure>
+			<face_lb_exposure      		type="double" 	rang="[0.0,255.0]"  default="10"    length="1">190</face_lb_exposure>
+            <face_hb_exposure      		type="double" 	rang="[0.0,255.0]"  default="130"   length="1">220</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</face_merge_mu>
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_darker_gamma_min_gamma>
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+		</iso>
+		
+		<iso value="3200"> <!--1122压光偏亮-->
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">160</lb_exposure>
+			<hb_exposure      			type="int"    	rang="[0.0,255.0]"  default="0"     length="1">190</hb_exposure>
+			<face_lb_exposure      		type="double" 	rang="[0.0,255.0]"  default="10"    length="1">200</face_lb_exposure>
+            <face_hb_exposure      		type="double" 	rang="[0.0,255.0]"  default="130"   length="1">230</face_hb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</face_merge_mu>
+			<face_gamma_brighten_min_gamma   type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_gamma_brighten_min_gamma>
+			<face_darker_gamma_min_gamma     type="double"   rang="[0,1]"   default="0.45"   length="1">0.45</face_darker_gamma_min_gamma>
+			<enable_hdr_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_hdr_hist_brighten>
+			<enable_post_hist_brighten        type="int"   rang="[0,1]"   default="0"   length="1">1</enable_post_hist_brighten>
+			<enable_auto_color               type="double"   rang="[0,1]"   default="0.45"   length="1">1</enable_auto_color>
+		</iso>
+		
+		<iso value="6400">
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="150"     length="1">150</lb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="150"    length="1">150</face_lb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</face_merge_mu>
+		</iso>
+		
+		<iso value="99999">
+			<hdr_obc       		  		type="double" rang="[0.0,10.0]"   default="1.5"   length="1">1.5</hdr_obc>
+			<hdr_obc_thres       		type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_obc_thres>
+			<hdr_irr_obc_thres      	type="double" rang="[0.0,1.0]"    default="0.8"   length="1">0.8</hdr_irr_obc_thres>
+			<deghost_over_exposure_rate_thres         type="double" rang="[0.0,1.0]"      default="0.006"   length="1">0.006</deghost_over_exposure_rate_thres>
+
+			<lb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</lb_contrast>
+			<hb_contrast      			type="int"    rang="[0, 1.0]"     default="0"     length="1">0</hb_contrast>
+			<face_lb_contrast    		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_lb_contrast>
+			<face_hb_contrast      		type="int"    rang="[0, 1.0]"     default="0"     length="1">0.0</face_hb_contrast>
+
+			<lb_exposure      			type="int"    rang="[0.0,255.0]"  default="150"     length="1">150</lb_exposure>
+			<face_lb_exposure      		type="double" rang="[0.0,255.0]"  default="150"    length="1">150</face_lb_exposure>
+			<merge_mu                   type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</merge_mu>
+			<face_merge_mu              type="double" rang="[0,1]"   	  default="0.6"   length="1">0.6</face_merge_mu>
+		</iso>
+    </params>
+</image_refiner>

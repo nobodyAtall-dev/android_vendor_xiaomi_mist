@@ -1,0 +1,209 @@
+{
+  "config":
+  {
+    "hw_platform": ["QRD"],
+    "soc_id": ["568"]
+  },
+  "sip1328":{
+    "owner": "sns_sip1328",
+    ".als":{
+      "owner": "sns_sip1328",
+      ".config":{
+        "owner": "sns_sip1328",
+        "is_dri":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "hw_id":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "res_idx":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "sync_stream":{ "type": "int", "ver": "0",
+          "data": "0"
+        }
+      }
+    }
+  },
+  "sip1328_platform":{
+    "owner": "sns_sip1328",
+    ".config":{
+      "owner": "sns_sip1328",
+      "bus_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "bus_instance":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "slave_config":{ "type": "int", "ver": "0",
+        "data": "91"
+      },
+      "min_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "400"
+      },
+      "max_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "400"
+      },
+      "reg_addr_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "dri_irq_num":{ "type": "int", "ver": "0",
+        "data": "62"
+      },
+      "irq_pull_type":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "irq_is_chip_pin":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "irq_drive_strength":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "irq_trigger_type":{ "type": "int", "ver": "0",
+        "data": "4"
+      },
+      "num_rail":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "rail_on_state":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "vddio_rail":{ "type": "str", "ver": "0",
+        "data": "/pmic/client/sensor_vddio"
+      },
+      "rigid_body_type":{ "type": "int", "ver": "0",
+      "data": "0"
+      }
+    },
+    ".als":{
+      "owner": "sns_sip1328",
+      ".fac_cal":{
+        "owner": "sns_sip1328",
+        "lux_scale":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "ch0_dark_scale":{ "type": "flt", "ver": "0",
+          "data": "0.0"
+        },
+        "ch1_dark_scale":{ "type": "flt", "ver": "0",
+          "data": "0.0"
+        }
+      },
+      ".fac_cal_original":{
+        "owner": "sns_sip1328",
+        "lux_scale":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        }
+      },
+      ".def_config":{
+        "owner": "sns_sip1328",
+        "auto_gain":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "again":{ "type": "flt", "ver": "0",
+          "data": "9.0"
+        },
+        "max_again":{ "type": "flt", "ver": "0",
+          "data": "12.0"
+        },
+        "inte_time":{ "type": "flt", "ver": "2",
+        "data": "150.0"
+        },
+        "asd_time":{ "type": "flt", "ver": "2",
+          "data": "100.0"
+        },
+        "rst_num":{ "type": "flt", "ver": "2",
+          "data": "8.0"
+        }
+      },
+      ".config":{
+        "owner": "sns_sip1328",
+        "is_bod":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "reserved":{ "type": "flt", "ver": "0",
+          "data": "0.0"
+        }
+      }
+    },
+    ".coefficient":{
+      "owner": "sns_sip1328",
+      "0":{ "type": "flt", "ver": "2",
+        "data": "451.799"
+      },
+      "1":{ "type": "flt", "ver": "2",
+        "data": "399.894"
+      },
+      "2":{ "type": "flt", "ver": "2",
+        "data": "367.384"
+      },
+      "3":{ "type": "flt", "ver": "2",
+        "data": "305.145"
+      },
+      "4":{ "type": "flt", "ver": "2",
+        "data": "0.08667"
+      },
+      "5":{ "type": "flt", "ver": "2",
+        "data": "0.26918"
+      },
+      "6":{ "type": "flt", "ver": "2",
+        "data": "0.55741"
+      },
+      "7":{ "type": "flt", "ver": "0",
+        "data": "700.0"
+      },
+      "8":{ "type": "flt", "ver": "0",
+        "data": "0"
+      },
+      "9":{ "type": "flt", "ver": "0",
+        "data": "700.0"
+      },
+      "10":{ "type": "flt", "ver": "0",
+        "data": "0"
+      },
+      "11":{ "type": "flt", "ver": "0",
+        "data": "953.0"
+      },
+      "12":{ "type": "flt", "ver": "0",
+        "data": "195.0"
+      },
+      "13":{ "type": "flt", "ver": "0",
+        "data": "381.0"
+      }
+    },
+    ".boled_algo_params":{
+      "owner": "sns_sip1328",
+      "coef":{ "type": "flt", "ver": "1",
+        "data": "1.6921"
+      },
+      "exp":{ "type": "flt", "ver": "1",
+        "data": "-0.329"
+      },
+      "dc_coef1":{ "type": "flt", "ver": "1",
+        "data": "1.6921000"
+      },
+      "dc_coef2":{ "type": "flt", "ver": "1",
+        "data": "-0.329000"
+      },
+      "dc_coef3":{ "type": "flt", "ver": "1",
+        "data": "-0.0191000"
+      },
+      "dc_coef4":{ "type": "flt", "ver": "1",
+        "data": "6.4295000"
+      },
+      "pwm_coef1":{ "type": "flt", "ver": "1",
+        "data": "-0.219000"
+      },
+      "pwm_coef2":{ "type": "flt", "ver": "1",
+        "data": "1.3869000"
+      },
+      "threshold_pwm_dc":{ "type": "flt", "ver": "1",
+        "data": "294"
+      },
+      "threshold_dc":{ "type": "flt", "ver": "1",
+        "data": "323"
+      }
+    }
+  }
+}
+
