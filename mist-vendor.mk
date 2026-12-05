@@ -997,7 +997,6 @@ PRODUCT_PACKAGES += \
     libadsprpc \
     libagm \
     libagmclient \
-    libalsautilsv2 \
     libandroid_runtime_lazy \
     libaodoptfeature \
     libapengine \
@@ -1015,7 +1014,6 @@ PRODUCT_PACKAGES += \
     libaudioroute \
     libaudioserviceexampleimpl \
     libaudioutils \
-    libavservices_minijail \
     libbatching \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl \
