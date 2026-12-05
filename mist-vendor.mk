@@ -1273,7 +1273,6 @@ PRODUCT_PACKAGES += \
     libqti-sslite \
     libqti-util \
     libqti-utils \
-    libqti_vndfwk_detect \
     libqti_vndfwk_detect_vendor \
     libqtikeymaster4 \
     libqtikeymint \
