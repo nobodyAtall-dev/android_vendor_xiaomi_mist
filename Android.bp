@@ -434,16 +434,16 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@2.1",
                 "libdmabufheap",
-                "libgralloccore",
-                "libgrallocutils",
+                "libgralloccore_mist",
+                "libgrallocutils_mist",
                 "libmapperutils",
                 "libvndksupport",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
                 "libbinder_ndk",
-                "libdisplayconfig.qti",
-                "libgralloc.qti",
+                "libdisplayconfig.qti_mist",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
                 "libz",
                 "libc",
@@ -3641,7 +3641,7 @@ cc_prebuilt_library_shared {
                 "libgralloctypes",
                 "vendor.qti.hardware.display.mapper@4.0",
                 "android.hardware.graphics.mapper@4.0",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "vendor.qti.hardware.display.mapperextensions@1.1",
                 "libhidlbase",
                 "libutils",
@@ -4147,14 +4147,14 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@2.1",
                 "libdmabufheap",
-                "libgralloccore",
-                "libgrallocutils",
+                "libgralloccore_mist",
+                "libgrallocutils_mist",
                 "libmapperutils",
                 "libvndksupport",
                 "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
-                "libdisplayconfig.qti",
-                "libgralloc.qti",
+                "libdisplayconfig.qti_mist",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
                 "libc",
                 "libm",
@@ -4266,7 +4266,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.audio.core-V2-ndk",
                 "android.hardware.audio.effect-V2-ndk",
                 "android.hardware.audio.core.sounddose-V1-ndk",
-                "libar-pal",
+                "libar-pal_mist",
                 "libaudioserviceexampleimpl",
                 "libaudioplatformconverter.qti",
                 "qti-audio-types-aidl-V1-ndk",
@@ -4373,8 +4373,8 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libhidlbase",
-                "libgrallocutils",
-                "libgralloccore",
+                "libgrallocutils_mist",
+                "libgralloccore_mist",
                 "libgralloctypes",
                 "libsync",
                 "libdmabufheap",
@@ -5198,7 +5198,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libbinder_ndk",
                 "libmapperutils",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
                 "vendor.qti.hardware.display.mapper@4.0",
                 "android.hardware.graphics.mapper@4.0",
@@ -5857,7 +5857,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libagm",
+    name: "libagm_mist",
+    stem: "libagm",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5868,12 +5869,12 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libagm.so",
             ],
             shared_libs: [
-                "libar-gsl",
+                "libar-gsl_mist",
                 "liblog",
-                "liblx-osal",
+                "liblx-osal_mist",
                 "libaudioroute",
                 "libcutils",
-                "libats",
+                "libats_mist",
                 "libmisight",
                 "libtinyalsa",
                 "libaudio_log_utils",
@@ -5891,7 +5892,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libagmclient",
+    name: "libagmclient_mist",
+    stem: "libagmclient",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5938,7 +5940,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2",
                 "libpowercore",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libhidlbase",
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.config-V5-ndk",
@@ -6027,7 +6029,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libar-acdb",
+    name: "libar-acdb_mist",
+    stem: "libar-acdb",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6038,7 +6041,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libar-acdb.so",
             ],
             shared_libs: [
-                "liblx-osal",
+                "liblx-osal_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6052,7 +6055,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libar-gpr",
+    name: "libar-gpr_mist",
+    stem: "libar-gpr",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6063,7 +6067,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libar-gpr.so",
             ],
             shared_libs: [
-                "liblx-osal",
+                "liblx-osal_mist",
                 "libcutils",
                 "liblog",
                 "libc++",
@@ -6079,7 +6083,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libar-gsl",
+    name: "libar-gsl_mist",
+    stem: "libar-gsl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6090,10 +6095,10 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libar-gsl.so",
             ],
             shared_libs: [
-                "liblx-osal",
-                "libar-acdb",
-                "liblx-ar_util",
-                "libar-gpr",
+                "liblx-osal_mist",
+                "libar-acdb_mist",
+                "liblx-ar_util_mist",
+                "libar-gpr_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6107,7 +6112,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libar-pal",
+    name: "libar-pal_mist",
+    stem: "libar-pal",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6118,14 +6124,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libar-pal.so",
             ],
             shared_libs: [
-                "libar-gsl",
+                "libar-gsl_mist",
                 "liblog",
                 "libexpat",
-                "liblx-osal",
+                "liblx-osal_mist",
                 "libaudioroute",
                 "libcutils",
                 "libmisight",
-                "libagmclient",
+                "libagmclient_mist",
                 "libtinyalsa",
                 "libtinycompress",
                 "libc++",
@@ -6141,7 +6147,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libats",
+    name: "libats_mist",
+    stem: "libats",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6152,12 +6159,12 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libats.so",
             ],
             shared_libs: [
-                "liblx-osal",
+                "liblx-osal_mist",
                 "libutils",
                 "libcutils",
                 "libdiag",
-                "libar-gsl",
-                "libar-acdb",
+                "libar-gsl_mist",
+                "libar-acdb_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6241,7 +6248,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "android.hardware.audio.core-V2-ndk",
                 "android.media.audio.common.types-V3-ndk",
-                "libar-pal",
+                "libar-pal_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6698,7 +6705,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2",
                 "libpowercore",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libhidlbase",
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.config-V5-ndk",
@@ -6957,16 +6964,16 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@2.1",
                 "libdmabufheap",
-                "libgralloccore",
-                "libgrallocutils",
+                "libgralloccore_mist",
+                "libgrallocutils_mist",
                 "libmapperutils",
                 "libvndksupport",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
                 "libbinder_ndk",
-                "libdisplayconfig.qti",
-                "libgralloc.qti",
+                "libdisplayconfig.qti_mist",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
                 "vendor.qti.hardware.display.config-V2-ndk",
                 "libz",
@@ -7393,7 +7400,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcld80211",
+    name: "libcld80211_mist",
+    stem: "libcld80211",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7603,10 +7611,10 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libsdm-color",
                 "libbinder",
-                "libsdmutils",
+                "libsdmutils_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -7775,7 +7783,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libtinyxml2_1",
                 "libc++",
                 "libc",
@@ -7816,7 +7824,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdisplayconfig.qti",
+    name: "libdisplayconfig.qti_mist",
+    stem: "libdisplayconfig.qti",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7844,7 +7853,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdisplaydebug",
+    name: "libdisplaydebug_mist",
+    stem: "libdisplaydebug",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7882,7 +7892,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libdisplayqos.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libtinyxml2_1",
                 "libc++",
                 "libc",
@@ -7911,7 +7921,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -7938,13 +7948,13 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libcutils",
                 "libdisp-aba",
-                "libqdutils",
+                "libqdutils_mist",
                 "libutils",
                 "liblog",
                 "libbinder",
                 "libdrm",
                 "libtinyxml2",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libhidlbase",
                 "libdmabufheap",
                 "android.frameworks.sensorservice-V1-ndk",
@@ -8023,7 +8033,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdrmutils",
+    name: "libdrmutils_mist",
+    stem: "libdrmutils",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -8038,7 +8049,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libdrm",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -8364,7 +8375,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2",
                 "libpowercore",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libhidlbase",
                 "libsqlite",
                 "libbase",
@@ -8592,7 +8603,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgpu_tonemapper",
+    name: "libgpu_tonemapper_mist",
+    stem: "libgpu_tonemapper",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -8607,7 +8619,7 @@ cc_prebuilt_library_shared {
                 "libEGL",
                 "libGLESv2",
                 "libGLESv3",
-                "libgrallocutils",
+                "libgrallocutils_mist",
                 "libhidlbase",
                 "libui",
                 "libutils",
@@ -8651,7 +8663,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgralloc.qti",
+    name: "libgralloc.qti_mist",
+    stem: "libgralloc.qti",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -8683,7 +8696,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgralloccore",
+    name: "libgralloccore_mist",
+    stem: "libgralloccore",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -8697,9 +8711,9 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libgrallocutils",
+                "libgrallocutils_mist",
                 "libgralloctypes",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libhidlbase",
                 "libion",
                 "libdmabufheap",
@@ -8720,7 +8734,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgrallocutils",
+    name: "libgrallocutils_mist",
+    stem: "libgrallocutils",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -8742,7 +8757,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@3.0",
                 "android.hardware.graphics.mapper@4.0",
                 "libbinder_ndk",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libc++",
                 "libc",
@@ -8843,7 +8858,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libhistogram",
+    name: "libhistogram_mist",
+    stem: "libhistogram",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -8943,7 +8959,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libintervmipc.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libqrtr",
                 "libc++",
                 "libc",
@@ -10216,7 +10232,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liblx-ar_util",
+    name: "liblx-ar_util_mist",
+    stem: "liblx-ar_util",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -10228,7 +10245,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "liblx-osal",
+                "liblx-osal_mist",
                 "libmisight",
                 "libcutils",
                 "libc++",
@@ -10244,7 +10261,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liblx-osal",
+    name: "liblx-osal_mist",
+    stem: "liblx-osal",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -10289,12 +10307,12 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libgralloctypes",
-                "libgrallocutils",
+                "libgrallocutils_mist",
                 "libhidlbase",
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@4.0",
                 "libbinder_ndk",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libutilscallstack",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libvndksupport",
@@ -10322,13 +10340,13 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmcs.so",
             ],
             shared_libs: [
-                "libagm",
+                "libagm_mist",
                 "libaudioroute",
-                "libar-acdb",
+                "libar-acdb_mist",
                 "liblog",
                 "libcutils",
-                "libats",
-                "liblx-osal",
+                "libats_mist",
+                "liblx-osal_mist",
                 "libtinyalsa",
                 "libc++",
                 "libc",
@@ -10447,7 +10465,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libion",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libvmmem",
                 "libc++",
                 "libc",
@@ -11096,7 +11114,7 @@ cc_prebuilt_library_shared {
                 "libconfigdb",
                 "libqmi_cci",
                 "libqmi_common_so",
-                "librmnetctl",
+                "librmnetctl_mist",
                 "libnicm_utils",
                 "libnicm_netlink",
                 "libnicm_recovery",
@@ -11312,7 +11330,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2",
                 "libpowercore",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libhidlbase",
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.config-V5-ndk",
@@ -11468,7 +11486,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libpalclient",
+    name: "libpalclient_mist",
+    stem: "libpalclient",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -11875,7 +11894,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2",
                 "libpowercore",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libhidlbase",
                 "libsqlite",
                 "libbinder_ndk",
@@ -11946,7 +11965,7 @@ cc_prebuilt_library_shared {
                 "libqti-qesdk-secure",
                 "libmeters-ns",
                 "liblmutils-ns",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.config-V12-ndk",
                 "libc++",
@@ -12103,7 +12122,7 @@ cc_prebuilt_library_shared {
                 "libqc2audio_basecodec",
                 "libcodec2_vndk",
                 "libstagefright_foundation",
-                "libpalclient",
+                "libpalclient_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -12631,9 +12650,9 @@ cc_prebuilt_library_shared {
                 "libqcodec2_base",
                 "libqcodec2_platform",
                 "libhidlbase",
-                "libgrallocutils",
+                "libgrallocutils_mist",
                 "libgralloctypes",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libvndksupport",
                 "libmapperutils",
                 "android.hardware.graphics.allocator-V2-ndk",
@@ -13247,7 +13266,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqdMetaData",
+    name: "libqdMetaData_mist",
+    stem: "libqdMetaData",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13262,7 +13282,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libhidlbase",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
                 "libc++",
                 "libc",
@@ -13291,7 +13311,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libsdm-color",
                 "libbinder",
                 "libc++",
@@ -13321,7 +13341,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libsdm-color",
                 "libbinder",
                 "libjsoncpp",
@@ -13352,7 +13372,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libsdm-color",
                 "libbinder",
                 "libtinyxml2_1",
@@ -13434,7 +13454,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqdutils",
+    name: "libqdutils_mist",
+    stem: "libqdutils",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13449,7 +13470,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libbinder",
-                "libqservice",
+                "libqservice_mist",
                 "libgralloctypes",
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@4.0",
@@ -13946,9 +13967,9 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libqrtr",
-                "libsdmutils",
+                "libsdmutils_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -13986,7 +14007,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqservice",
+    name: "libqservice_mist",
+    stem: "libqservice",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -14209,7 +14231,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libthermalclient",
                 "libperfconfig",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libperfioctl",
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.config-V5-ndk",
@@ -14633,7 +14655,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/librcmask.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -14810,7 +14832,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "librmnetctl",
+    name: "librmnetctl_mist",
+    stem: "librmnetctl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -14999,7 +15022,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsdedrm",
+    name: "libsdedrm_mist",
+    stem: "libsdedrm",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -15014,8 +15038,8 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libdrm",
-                "libdrmutils",
-                "libdisplaydebug",
+                "libdrmutils_mist",
+                "libdisplaydebug_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -15044,9 +15068,9 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libbinder",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libtinyxml2_1",
-                "libsdmutils",
+                "libsdmutils_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -15072,7 +15096,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -15097,8 +15121,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdm-disp-vndapis.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
-                "libqservice",
+                "libdisplaydebug_mist",
+                "libqservice_mist",
                 "libbinder",
                 "libcutils",
                 "libutils",
@@ -15116,7 +15140,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsdmcore",
+    name: "libsdmcore_mist",
+    stem: "libsdmcore",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -15133,11 +15158,11 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
-                "libsdmutils",
+                "libdisplaydebug_mist",
+                "libsdmutils_mist",
                 "libdrm",
-                "libdrmutils",
-                "libsdedrm",
+                "libdrmutils_mist",
+                "libsdedrm_mist",
                 "libsdmdal",
                 "libbinder_ndk",
                 "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk",
@@ -15168,11 +15193,11 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
-                "libsdmutils",
+                "libdisplaydebug_mist",
+                "libsdmutils_mist",
                 "libdrm",
-                "libdrmutils",
-                "libsdedrm",
+                "libdrmutils_mist",
+                "libsdedrm_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -15197,8 +15222,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsdmextension.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
-                "libsdmutils",
+                "libdisplaydebug_mist",
+                "libsdmutils_mist",
                 "libdisplayqos",
                 "libsdm-color",
                 "libdisplayskuutils",
@@ -15207,7 +15232,7 @@ cc_prebuilt_library_shared {
                 "libcrypto",
                 "libssl",
                 "libsdmdal",
-                "libsdedrm",
+                "libsdedrm_mist",
                 "libutils",
                 "libmemutils",
                 "libvmfilexfer",
@@ -15233,7 +15258,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsdmutils",
+    name: "libsdmutils_mist",
+    stem: "libsdmutils",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -15247,7 +15273,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -15545,11 +15571,11 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libsdm-color",
                 "libbinder",
                 "libtinyxml2",
-                "libsdmutils",
+                "libsdmutils_mist",
                 "libdrm",
                 "libdigital-dimming",
                 "libc++",
@@ -15579,10 +15605,10 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libsdm-color",
                 "libbinder",
-                "libsdmutils",
+                "libsdmutils_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -16341,7 +16367,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libtinyxml2",
                 "libpowercore",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libhidlbase",
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.config-V5-ndk",
@@ -16398,7 +16424,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libvmfilexfer.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
+                "libdisplaydebug_mist",
                 "libqrtr",
                 "libmemutils",
                 "libc++",
@@ -16455,7 +16481,7 @@ cc_prebuilt_library_shared {
                 "libminijail",
                 "libavservices_minijail",
                 "vendor.display.config@2.0",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -17245,7 +17271,7 @@ cc_prebuilt_library_shared {
                 "libqcci_legacy",
                 "libqmi_cci",
                 "libqmi_common_so",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libqcrilNrLogger",
                 "libxml2",
                 "libc++",
@@ -18967,14 +18993,14 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@2.1",
                 "libdmabufheap",
-                "libgralloccore",
-                "libgrallocutils",
+                "libgralloccore_mist",
+                "libgrallocutils_mist",
                 "libmapperutils",
                 "libvndksupport",
                 "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
-                "libdisplayconfig.qti",
-                "libgralloc.qti",
+                "libdisplayconfig.qti_mist",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
                 "android.hardware.graphics.allocator@4.0",
                 "libz",
@@ -20262,7 +20288,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.vibrator-V2-ndk",
                 "libbinder_ndk",
                 "liblog",
-                "libpalclient",
+                "libpalclient_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -23133,7 +23159,7 @@ cc_prebuilt_binary {
                 "liblog",
                 "libdiag",
                 "libdsutils",
-                "librmnetctl",
+                "librmnetctl_mist",
                 "libqmi_cci",
                 "libqmiservices",
                 "libnetutils",
@@ -23258,7 +23284,7 @@ cc_prebuilt_binary {
                 "libqmi_cci",
                 "libqmi_common_so",
                 "libnl",
-                "libcld80211",
+                "libcld80211_mist",
                 "libperipheral_client",
                 "libmdmdetect",
                 "libc++",
@@ -23524,7 +23550,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.boot-service.qti",
+    name: "android.hardware.boot-service.qti_mist",
+    stem: "android.hardware.boot-service.qti",
     owner: "xiaomi",
     target: {
         android_arm64: {
@@ -23761,7 +23788,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.thermal-service.qti",
+    name: "android.hardware.thermal-service.qti_mist",
+    stem: "android.hardware.thermal-service.qti",
     owner: "xiaomi",
     target: {
         android_arm64: {
@@ -24004,7 +24032,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.qti.hardware.display.allocator-service",
+    name: "vendor.qti.hardware.display.allocator-service_mist",
+    stem: "vendor.qti.hardware.display.allocator-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
@@ -24018,9 +24047,9 @@ cc_prebuilt_binary {
                 "libbinder",
                 "libbinder_ndk",
                 "libhidlbase",
-                "libgrallocutils",
+                "libgrallocutils_mist",
                 "libmapperutils",
-                "libgralloccore",
+                "libgralloccore_mist",
                 "libgralloctypes",
                 "vendor.qti.hardware.display.mapper@3.0",
                 "vendor.qti.hardware.display.mapper@4.0",
@@ -24034,7 +24063,7 @@ cc_prebuilt_binary {
                 "vendor.qti.hardware.display.mapperextensions@1.3",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "libjsoncpp",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libutilscallstack",
                 "libvndksupport",
                 "libc++",
@@ -24088,7 +24117,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.qti.hardware.display.composer-service",
+    name: "vendor.qti.hardware.display.composer-service_mist",
+    stem: "vendor.qti.hardware.display.composer-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
@@ -24098,7 +24128,7 @@ cc_prebuilt_binary {
             shared_libs: [
                 "libbinder",
                 "libhardware",
-                "libhistogram",
+                "libhistogram_mist",
                 "libutils",
                 "libcutils",
                 "libsync",
@@ -24106,27 +24136,27 @@ cc_prebuilt_binary {
                 "liblog",
                 "libfmq",
                 "libhardware_legacy",
-                "libsdmcore",
-                "libqservice",
-                "libdisplaydebug",
-                "libsdmutils",
+                "libsdmcore_mist",
+                "libqservice_mist",
+                "libdisplaydebug_mist",
+                "libsdmutils_mist",
                 "libui",
-                "libgpu_tonemapper",
+                "libgpu_tonemapper_mist",
                 "libEGL",
                 "libGLESv2",
                 "libGLESv3",
                 "android.hardware.graphics.composer3-V3-ndk",
                 "android.hardware.graphics.allocator-V2-ndk",
-                "libgralloc.qti",
+                "libgralloc.qti_mist",
                 "libgralloctypes",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "libdrm",
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
                 "vendor.qti.hardware.display.config-V7-ndk",
                 "vendor.qti.hardware.display.composer3-V1-ndk",
                 "vendor.qti.hardware.display.demura-V1-ndk",
-                "libgrallocutils",
+                "libgrallocutils_mist",
                 "libtinyxml2",
                 "libmapperutils",
                 "libvndksupport",
@@ -24865,7 +24895,7 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "libz",
                 "libcrypto",
-                "libcld80211",
+                "libcld80211_mist",
                 "libqmi_cci",
                 "libqmi_common_so",
                 "libdiag",
@@ -25242,8 +25272,8 @@ cc_prebuilt_binary {
             shared_libs: [
                 "libcutils",
                 "libutils",
-                "libqservice",
-                "libsdmutils",
+                "libqservice_mist",
+                "libsdmutils_mist",
                 "libbinder",
                 "liblog",
                 "libc++",
@@ -25310,7 +25340,7 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "libui",
                 "libhidlbase",
-                "libdisplayconfig.qti",
+                "libdisplayconfig.qti_mist",
                 "android.hardware.graphics.allocator@4.0",
                 "android.hardware.graphics.allocator-V2-ndk",
                 "android.hardware.graphics.mapper@4.0",
@@ -25588,7 +25618,7 @@ cc_prebuilt_binary {
                 "liblog",
                 "libdiag",
                 "libdsutils",
-                "librmnetctl",
+                "librmnetctl_mist",
                 "libqmi_cci",
                 "libqmiservices",
                 "libnetutils",
