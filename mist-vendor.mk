@@ -1812,7 +1812,6 @@ PRODUCT_PACKAGES += \
     libcneapiclient \
     libcneoplookup \
     libcneqmiutils \
-    libcodec2_hidl_plugin \
     libcolor-default \
     libcolortempmode \
     libcom.qti.chinodeutils \
