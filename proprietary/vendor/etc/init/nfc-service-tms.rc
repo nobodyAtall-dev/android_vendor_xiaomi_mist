@@ -1,0 +1,14 @@
+service nfc_hal_service.tms.aidl /vendor/bin/hw/android.hardware.nfc-service-tms
+    class hal
+    user nfc
+    group nfc
+    disabled
+
+on property:ro.boot.board_id=S88929AA1
+    start nfc_hal_service.tms.aidl
+on property:ro.boot.board_id=S88939AA1
+    start nfc_hal_service.tms.aidl
+on property:ro.boot.board_id=S88939HA1
+    start nfc_hal_service.tms.aidl
+on property:ro.boot.board_id=S88939AA2
+    start nfc_hal_service.tms.aidl

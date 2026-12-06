@@ -1,0 +1,8 @@
+service vendor.miguardca /odm/bin/miguardca
+    class hal
+    user system
+    group system
+    oneshot
+    disabled
+    interface aidl vendor.xiaomi.hardware.miguardca.IMiguardService/default
+

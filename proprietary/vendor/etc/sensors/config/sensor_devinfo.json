@@ -1,0 +1,54 @@
+{
+  "config":{
+    "hw_platform": ["QRD"],
+    "soc_id": ["568"]
+  },
+  "sensor_devinfo": {
+    "owner": "NA",
+    ".gsensor_stk83xx":{
+      "owner": "NA",
+      "cal_path": {"type": "str", "ver": "0",
+                   "data": "stk83xx_0_platform.accel.fac_cal.bias"
+	  },
+      "key": {"type": "str", "ver": "0",
+                   "data": "stk83xx_0_platform.accel.fac_cal.bias"
+      }
+    },
+    ".gsensor_lis2doc":{
+      "owner": "NA",
+      "cal_path": {"type": "str", "ver": "0",
+                   "data": "lis2doc_0_platform.accel.fac_cal.bias"
+      },
+      "key": {"type": "str", "ver": "0",
+                   "data": "lis2doc_0_platform.accel.fac_cal.bias"
+      }
+    },
+    ".als_stk_stk6a2x": {
+      "owner": "NA",
+      "cal_path": {"type": "str", "ver": "0",
+                   "data": "stk6a2x_0_platform.als.fac_cal"
+      },
+      "key": {"type": "str", "ver": "0",
+                   "data": "stk6a2x_0_platform.als.fac_cal"
+      }
+    },
+    ".als_sip1328": {
+      "owner": "NA",
+      "cal_path": {"type": "str", "ver": "0",
+                   "data": "sip1328_platform.als.fac_cal"
+      },
+      "key": {"type": "str", "ver": "0",
+                   "data": "sip1328_platform.als.fac_cal"
+      }
+    },
+    ".sar_hx9036": {
+      "owner": "NA",
+      "cal_path": {"type": "str", "ver": "0",
+                    "data": "hx9036_0_platform.offset"
+      },
+      "key": {"type": "str", "ver": "0",
+                    "data": "hx9036_0_platform.offset"
+      }
+    }
+  }
+}

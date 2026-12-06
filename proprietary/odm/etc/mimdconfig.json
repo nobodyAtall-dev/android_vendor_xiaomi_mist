@@ -1,0 +1,90 @@
+{
+	"PolicyControlMaskLocal": "1111110",
+	"BootReclaimTarget": [
+		{
+			"MemorySize": 4000000,
+			"MemAvailable": 2700000,
+			"MemFree": 600000,
+			"MaxReclaimPages": 12500,
+			"MaxRefaultRatio": 0.2,
+			"ReservedAnon": 500000,
+			"ReservedCache": 4000000,
+			"MaxCompacted": 1500000,
+			"PollingCount": 30
+		},
+		{
+			"MemorySize": 6000000,
+			"MemAvailable": 3800000,
+			"MemFree": 600000,
+			"MaxReclaimPages": 12500,
+			"MaxRefaultRatio": 0.2,
+			"ReservedAnon": 500000,
+			"ReservedCache": 4000000,
+			"MaxCompacted": 1500000,
+			"PollingCount": 30
+		},
+		{
+			"MemorySize": 8000000,
+			"MemAvailable": 4800000,
+			"MemFree": 600000,
+			"MaxReclaimPages": 12500,
+			"MaxRefaultRatio": 0.2,
+			"ReservedAnon": 500000,
+			"ReservedCache": 4000000,
+			"MaxCompacted": 1500000,
+			"PollingCount": 30
+		},
+		{
+			"MemorySize": 12000000,
+			"MemAvailable": 8700000,
+			"MemFree": 600000,
+			"MaxReclaimPages": 12500,
+			"MaxRefaultRatio": 0.2,
+			"ReservedAnon": 500000,
+			"ReservedCache": 4000000,
+			"MaxCompacted": 1500000,
+			"PollingCount": 30
+		}
+        ],
+	"memitem":[
+	],
+	"actionitem": [
+		{
+		"name": "global_reclaim",
+		"path": "/proc/global_reclaim"
+		}
+	],
+	"policy": [
+		{
+		"name":       "app_die",
+		"memitem":    [ "appidx", "appidx", "memitem_x_cache" ],
+		"algo":       [ "low", "high", "high"],
+		"threshold":  [ "1", "43", "1000"],
+		"actionitem": [ "actionitem_x_cache" ],
+		"target":     [ "100000100" ],
+		"mem_size":   "",
+		"type":  "4"
+		},
+		{
+		"name":       "app_fg",
+		"memitem":    [ "appidx", "appidx" ],
+		"algo":       [ "low", "high" ],
+		"threshold":  [ "1", "43" ],
+		"actionitem": [ "" ],
+		"target":     [ "" ],
+		"mem_size":   "",
+		"type":  "2"
+		},
+		{
+		"name":       "screen_off_reclaim",
+		"memitem":    [ "memitem_misc" , "meminfo_MemFree"],
+		"algo":       [ "equal" , "low"],
+		"threshold":  [ "2" , "600000"],
+		"actionitem": [ "global_reclaim", "global_reclaim"],
+		"target":     [ "30012500", "20012500" ],
+		"mem_size":   "",
+		"type":  "1"
+		}
+	],
+	"app_map": []
+}

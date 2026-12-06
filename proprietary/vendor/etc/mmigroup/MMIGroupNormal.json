@@ -1,0 +1,170 @@
+{
+	"mmigroupConfig": {
+		"hideDiskMountUi": true
+	},
+	"systemConfig": {
+		"Attestation": false,
+		"Widewine": false,
+		"IFAA_Version": false,
+		"FIDO_Version": false
+	},
+	"itemConfig": [{
+			"showName": "VersionInfo",
+			"paramconfig": {
+				"AddInfo": {
+					"SecureBoot": "any",
+					"//TPcolor": "any",
+					"CPUID": "any",
+					"TP": "any",
+					"RPMB": "any",
+					"CameraInfo": "any",
+					"BuildNumber": "any",
+					"BaseBandVersion": "any",
+					"KernelVersion": "any",
+					"LCM": "any",
+					"verifiedbootstate": "green",
+					"System_Verity": "true"
+				}
+			}
+		},
+		{
+			"showName": "SimCard_HotPlug"
+		},
+		{
+			"showName": "Sdcard_Intent"
+		},
+		{
+			"showName": "KeyPad",
+			"paramconfig": {
+				"keyCode": [
+					"VOLUME_UP",
+					"VOLUME_DOWN",
+					"POWER"
+				]
+			}
+		},
+		{
+			"showName": "TpOpenShort"
+		},
+		{
+			"showName": "LCD",
+			"paramconfig": {
+				"lcd_pic": [
+					"01-P19-W255;120;4095;null;0;2000",
+					"01-P19-W255;120;2047;null;0;2000",
+					"02-P19-R255;120;2047;null;0;2000",
+					"03-P19-G255;120;2047;null;0;2000",
+					"04-P19-B255;120;2047;null;0;2000",
+					"06-P19-W0;120;2047;null;0;2000",
+					"07-P19-Crosstalk;120;2047;null;0;2000",
+					"08-P19-W87;120;2047;null;0;2000",
+					"09-P19-W32;120;8;null;0;2000",
+					"10-P19-W10;120;405;null;0;2000",
+					"11-P19-guodu;120;8;null;0;2000",
+					"11-P19-guodu;120;2047;null;0;2000",
+					"11-P19-guodu;120;4095;null;0;2000",
+					"12-P19-chongzai;120;2047;null;0;2000",
+					"01-P19-W255;60;2047;null;0;2000",
+					"06-P19-W0;60;4095;null;0;2000",
+					"07-P19-Crosstalk;60;2047;null;0;2000",
+					"08-P19-W87;60;2047;null;0;2000",
+					"09-P19-W32;60;8;null;0;2000",
+					"10-P19-W10;60;405;null;0;2000",
+					"11-P19-guodu;60;8;null;0;2000",
+					"11-P19-guodu;60;2047;null;0;2000",
+					"11-P19-guodu;60;4095;null;0;2000",
+					"12-P19-chongzai;60;2047;null;0;2000",
+					"13-P19-AOD;60;0;null;2;2000",
+					"13-P19-AOD;60;0;null;1;2000"
+				]
+			}
+		},
+		{
+			"showName": "TouchScreen"
+		},
+		{
+			"showName": "LightTEST"
+		},
+		{
+			"showName": "MainCamera"
+		},
+		{
+			"showName": "QVGATEST"
+		},
+		{
+			"showName": "FrontCamera"
+		},
+		{
+			"showName": "Charge"
+		},
+		{
+			"showName": "FastCharge"
+		},
+		{
+			"showName": "WlanAP"
+		},
+		{
+			"showName": "WlanAddress"
+		},
+		{
+			"showName": "BluetoothDevice"
+		},
+		{
+			"showName": "BluetoothAddress"
+		},
+		{
+			"showName": "GPS"
+		},
+		{
+			"showName": "OTG",
+			"paramconfig": {
+				"support_udisk": true,
+				"is_show_storage": true,
+				"support_typec": true,
+				"support_mouse": true
+			}
+		},
+		{
+			"showName": "Magnetic"
+		},
+		{
+			"showName": "Accelerometer",
+			"paramconfig": {
+				"support_calibrate": false
+			}
+		},
+		{
+			"showName": "Optical"
+		},
+		{
+			"showName": "BottomSpeaker"
+		},
+		{
+			"showName": "Receiver"
+		},
+		{
+			"showName": "MainMicToHeadPhone"
+		},
+		{
+			"showName": "HeadSet"
+		},
+		{
+			"showName": "fingerprint"
+		},
+		{
+			"showName": "fingerprint_enroltest"
+		},
+		{
+			"showName": "Vibrator",
+			"paramconfig": {
+				"is_auto_vibrate": false
+			}
+		},
+		{
+			"showName": "NFC"
+		},
+		{
+			"showName": "Sar"
+		}
+	]
+}

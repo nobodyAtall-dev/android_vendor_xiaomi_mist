@@ -1,0 +1,24 @@
+{
+  "config":{
+    "hw_platform": ["QRD"],
+    "soc_id": ["568"]
+   },
+   "sar_algo_1": {
+     "owner": "sar_algo_1",
+     ".sar_config":{
+       "owner": "sar_algo_1",
+       "use_step": {
+          "ver": "0", "type": "flt", "data": "1"
+        },
+        "step_limit": {
+          "ver": "0", "type": "flt", "data": "100"
+        },
+        "threhold_cs4_min": {
+          "ver": "2", "type": "flt", "data": "126"
+        },
+        "threhold_cs4_max": {
+          "ver": "2", "type": "flt", "data": "144"
+        }
+      }
+    }
+  }

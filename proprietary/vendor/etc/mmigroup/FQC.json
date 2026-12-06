@@ -1,0 +1,102 @@
+{
+	"itemConfig": [{
+			"showName": "VersionInfo"
+		},
+		{
+			"showName": "SimCard_HotPlug"
+		},
+		{
+			"showName": "Sdcard_Intent"
+		},
+		{
+			"showName": "KeyPad"
+		},
+		{
+			"showName": "TpOpenShort"
+		},
+		{
+			"showName": "LCD"
+		},
+		{
+			"showName": "LightTEST"
+		},
+		{
+			"showName": "TouchScreen"
+		},
+		{
+			"showName": "MainCamera"
+		},
+		{
+			"showName": "QVGATEST"
+		},
+		{
+			"showName": "FrontCamera"
+		},
+		{
+			"showName": "Charge"
+		},
+		{
+			"showName": "FastCharge"
+		},
+		{
+			"showName": "WlanAP"
+		},
+		{
+			"showName": "WlanAddress"
+		},
+		{
+			"showName": "BluetoothDevice"
+		},
+		{
+			"showName": "BluetoothAddress"
+		},
+		{
+			"showName": "GPS"
+		},
+		{
+			"showName": "OTG"
+		},
+		{
+			"showName": "Magnetic"
+		},
+		{
+			"showName": "Accelerometer",
+			"paramconfig": {
+				"support_calibrate": false
+			}
+		},
+		{
+			"showName": "Optical"
+		},
+		{
+			"showName": "BottomSpeaker"
+		},
+		{
+			"showName": "Receiver"
+		},
+		{
+			"showName": "MainMicToHeadPhone"
+		},
+		{
+			"showName": "HeadSet"
+		},
+		{
+			"showName": "fingerprint"
+		},
+		{
+			"showName": "fingerprint_once_enroltest"
+		},
+		{
+			"showName": "Vibrator",
+			"paramconfig": {
+				"is_auto_vibrate": false
+			}
+		},
+		{
+			"showName": "NFC"
+		},
+		{
+			"showName": "Sar"
+		}
+	]
+}
