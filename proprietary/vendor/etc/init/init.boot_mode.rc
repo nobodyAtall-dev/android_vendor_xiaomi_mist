@@ -1,5 +1,6 @@
 # add boot_mode service
 service boot_mode /vendor/bin/boot_mode
+    user root
     class main
     disabled
     oneshot

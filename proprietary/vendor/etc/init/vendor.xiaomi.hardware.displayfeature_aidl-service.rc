@@ -35,6 +35,7 @@ service displayfeature /vendor/bin/displayfeature
 
 #add display svi
 service svi_on /vendor/bin/ppd "svi:on"
+    user root
     class main
     group root system
     oneshot
