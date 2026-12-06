@@ -1756,6 +1756,7 @@ PRODUCT_PACKAGES += \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
+    libaudioutils_mist \
     libaxmlparsefirst \
     libbaa_BasedOnCC_VolDown \
     libbaa_ChargeInfo \
