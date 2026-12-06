@@ -18,7 +18,4 @@
         <fqname>IWifiDisplaySessionImageTrack/default</fqname>
         <fqname>IWifiDisplaySessionVideoTrack/default</fqname>
     </hal>
-    <sepolicy>
-        <version>202404</version>
-    </sepolicy>
 </manifest>
