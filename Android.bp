@@ -8339,6 +8339,8 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libQTEEConnector_listener",
+    // Mist boots its stock 4 KiB kernel and this prebuilt uses 4 KiB segments.
+    ignore_max_page_size: true,
     owner: "xiaomi",
     strip: {
         none: true,
