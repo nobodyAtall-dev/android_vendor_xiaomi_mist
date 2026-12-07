@@ -376,6 +376,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/odm/etc/permissions/sku_hcesimese_ssss/com.nxp.mifare.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_hcesimese_ssss/com.nxp.mifare.xml \
     vendor/xiaomi/mist/proprietary/odm/etc/setting.xml:$(TARGET_COPY_OUT_ODM)/etc/setting.xml \
     vendor/xiaomi/mist/proprietary/odm/etc/ueventd.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc \
+    vendor/xiaomi/mist/proprietary/product/etc/permissions/ims_ext_common.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/ims_ext_common.xml \
+    vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/qti_telephony_hidl_wrapper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_telephony_hidl_wrapper.xml \
+    vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/qti_telephony_utils.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_telephony_utils.xml \
     vendor/xiaomi/mist/proprietary/vendor/app/CACertService/oat/arm64/CACertService.odex:$(TARGET_COPY_OUT_VENDOR)/app/CACertService/oat/arm64/CACertService.odex \
     vendor/xiaomi/mist/proprietary/vendor/app/CACertService/oat/arm64/CACertService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/CACertService/oat/arm64/CACertService.vdex \
     vendor/xiaomi/mist/proprietary/vendor/app/CneApp/oat/arm64/CneApp.odex:$(TARGET_COPY_OUT_VENDOR)/app/CneApp/oat/arm64/CneApp.odex \
@@ -2546,6 +2549,18 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
     vendor_lib_rfsa_adsp_misound_res_spk_bin \
+    lib-imsvideocodec \
+    lib-imsvt \
+    lib-imsvtextutils \
+    lib-imsvtutils \
+    libdiag_system \
+    libimscamera_jni \
+    libimsmedia_jni \
+    vendor.qti.ImsRtpService-V2-ndk_ims_system \
+    vendor.qti.diaghal-V1-ndk_ims_system \
+    vendor.qti.diaghal@1.0_ims_system \
+    vendor.qti.imsrtpservice@3.0 \
+    vendor.qti.imsrtpservice@3.1 \
     libMiDispDevManager_odm \
     libaxmlparsefirst_odm \
     libclient2slpi.notifier \
@@ -2591,6 +2606,10 @@ PRODUCT_PACKAGES += \
     TrustZoneAccessService \
     TxPwrAdmin \
     goodix_sz \
+    ims \
+    ims-ext-common \
+    qti-telephony-hidl-wrapper \
+    qti-telephony-utils \
     ImsRtpService-aidl.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.gnss-aidl-service-qti.xml \
@@ -2954,3 +2973,7 @@ PRODUCT_PACKAGES += \
     tidad \
     vendor.xiaomi.hardware.mikeybag-service \
     vsimd
+
+PRODUCT_PACKAGES += \
+    system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
+    system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so
