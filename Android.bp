@@ -12080,7 +12080,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libbinder",
                 "libdrm",
-                "libtinyxml2",
+                "libtinyxml2_mist",
                 "libdisplaydebug",
                 "libhidlbase",
                 "libdmabufheap",
@@ -22693,7 +22693,7 @@ cc_prebuilt_library_shared {
                 "libdisplaydebug",
                 "libsdm-color",
                 "libbinder",
-                "libtinyxml2",
+                "libtinyxml2_mist",
                 "libsdmutils",
                 "libdrm",
                 "libdigital-dimming",
@@ -23734,6 +23734,31 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libtinyxml2_1.so",
             ],
             shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libtinyxml2_mist",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtinyxml2_mist.so",
+            ],
+            shared_libs: [
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -38088,7 +38113,7 @@ cc_prebuilt_binary {
                 "vendor.qti.hardware.display.composer3-V1-ndk",
                 "vendor.qti.hardware.display.demura-V1-ndk",
                 "libgrallocutils",
-                "libtinyxml2",
+                "libtinyxml2_mist",
                 "libmapperutils",
                 "libvndksupport",
                 "libc++",

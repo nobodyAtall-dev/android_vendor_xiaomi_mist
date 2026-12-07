@@ -2220,6 +2220,7 @@ PRODUCT_PACKAGES += \
     libtime_genoff \
     libtinycompress \
     libtinyxml2_1 \
+    libtinyxml2_mist \
     libtlpd \
     libtlpd_configmgr \
     libtlpd_crypto \
