@@ -1711,6 +1711,7 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libOpenCL_adreno \
     libQSEEComAPI \
+    libQTEEConnector_listener \
     libQTEEConnector_vendor \
     libQcelp13SwCodec \
     libQtiRilLoadable \
