@@ -1,5 +1,6 @@
 service interfaces.factoryInterface-V1-service /vendor/bin/hw/interfaces.factoryInterface-V1-service
     class late_start
+    disabled
     user system
     group root system nfc sdcard_rw sdcard_r media_rw oem_2901 vendor_qti_diag
     seclabel u:r:factory_services:s0
