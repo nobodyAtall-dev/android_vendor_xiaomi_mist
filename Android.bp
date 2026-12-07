@@ -34602,33 +34602,6 @@ android_app_import {
     system_ext_specific: true,
 }
 
-dex_import {
-    name: "ims-ext-common",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/product/framework/ims-ext-common.jar",
-    ],
-    product_specific: true,
-}
-
-dex_import {
-    name: "qti-telephony-hidl-wrapper",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system_ext/framework/qti-telephony-hidl-wrapper.jar",
-    ],
-    system_ext_specific: true,
-}
-
-dex_import {
-    name: "qti-telephony-utils",
-    owner: "xiaomi",
-    jars: [
-        "proprietary/system_ext/framework/qti-telephony-utils.jar",
-    ],
-    system_ext_specific: true,
-}
-
 prebuilt_etc_xml {
     name: "ImsRtpService-aidl.xml",
     owner: "xiaomi",

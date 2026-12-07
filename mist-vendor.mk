@@ -376,9 +376,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/odm/etc/permissions/sku_hcesimese_ssss/com.nxp.mifare.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_hcesimese_ssss/com.nxp.mifare.xml \
     vendor/xiaomi/mist/proprietary/odm/etc/setting.xml:$(TARGET_COPY_OUT_ODM)/etc/setting.xml \
     vendor/xiaomi/mist/proprietary/odm/etc/ueventd.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc \
-    vendor/xiaomi/mist/proprietary/product/etc/permissions/ims_ext_common.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/ims_ext_common.xml \
-    vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/qti_telephony_hidl_wrapper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_telephony_hidl_wrapper.xml \
-    vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/qti_telephony_utils.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_telephony_utils.xml \
     vendor/xiaomi/mist/proprietary/vendor/app/CACertService/oat/arm64/CACertService.odex:$(TARGET_COPY_OUT_VENDOR)/app/CACertService/oat/arm64/CACertService.odex \
     vendor/xiaomi/mist/proprietary/vendor/app/CACertService/oat/arm64/CACertService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/CACertService/oat/arm64/CACertService.vdex \
     vendor/xiaomi/mist/proprietary/vendor/app/CneApp/oat/arm64/CneApp.odex:$(TARGET_COPY_OUT_VENDOR)/app/CneApp/oat/arm64/CneApp.odex \
@@ -2607,9 +2604,6 @@ PRODUCT_PACKAGES += \
     TxPwrAdmin \
     goodix_sz \
     ims \
-    ims-ext-common \
-    qti-telephony-hidl-wrapper \
-    qti-telephony-utils \
     ImsRtpService-aidl.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.gnss-aidl-service-qti.xml \
