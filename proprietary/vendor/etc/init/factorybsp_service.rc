@@ -40,6 +40,6 @@ on property:persist.vendor.factory.log.level=*
 on property:persist.vendor.factory.disable.acm=*
     setprop persist.sys.factory.disable.acm ${persist.vendor.factory.disable.acm}
 
-on property:persist.sys.factory.ata_manual=*
-    setprop persist.vendor.sys.ata_manual ${persist.sys.factory.ata_manual}
+on property:persist.vendor.mist.stock.sys.factory.ata_manual=*
+    setprop persist.vendor.sys.ata_manual ${persist.vendor.mist.stock.sys.factory.ata_manual}
 

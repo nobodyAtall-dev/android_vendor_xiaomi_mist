@@ -31,7 +31,6 @@
 import /vendor/etc/init/hw/init.qti.kernel.rc
 
 on early-init
-    write /proc/sys/kernel/printk_devkmsg ratelimited
     export MEMTAG_OPTIONS off
 
 on init
@@ -309,9 +308,6 @@ on post-fs-data
     restorecon /sys/module/migt/parameters/flt_target_delta
 
 on init
-    insmod /vendor/lib/modules/mi_schedule.ko
-    insmod /vendor/lib/modules/metis.ko
-    insmod /vendor/lib/modules/migt.ko
 
 on early-boot
     start vendor.sensors
@@ -370,7 +366,7 @@ on boot
 on property:ro.boot.multisim=*
     setprop persist.radio.multisim.config ${ro.boot.multisim}
 
-on property:ro.miui.customized.region=lm_cr
+on property:ro.vendor.mist.stock.miui.customized.region=lm_cr
     setprop persist.radio.multisim.config ssss
 #-ExtR HONGMI-168554, p-wangpeng39, 20230330, add, for gt_tg configuration single card requirements
 
@@ -467,13 +463,6 @@ service vendor.cnss_diag /system/vendor/bin/cnss_diag -q -f -t HELIUM
    oneshot
 
 on init
-    insmod /vendor/lib/modules/millet_core.ko
-    insmod /vendor/lib/modules/binder_gki.ko
-    insmod /vendor/lib/modules/millet_binder.ko
-    insmod /vendor/lib/modules/millet_hs.ko
-    insmod /vendor/lib/modules/millet_pkg.ko
-    insmod /vendor/lib/modules/millet_sig.ko
-    insmod /vendor/lib/modules/millet_oem_cgroup.ko
 
 on early-boot && property:persist.vendor.pcie.boot_option=*
     write /sys/bus/platform/devices/1c00000.qcom,pcie/debug/boot_option ${persist.vendor.pcie.boot_option}
@@ -504,7 +493,7 @@ on property:persist.vendor.tcpdump.enable=true
 on property:persist.vendor.tcpdump.enable=false
     stop vendor.tcpdump
 
-on property:persist.sys.cota.carrier=OR
+on property:persist.vendor.mist.stock.sys.cota.carrier=OR
     stop vendor.tcpdump
 
 service startpktlog /system/vendor/bin/iwpriv wlan0 pktlog 2

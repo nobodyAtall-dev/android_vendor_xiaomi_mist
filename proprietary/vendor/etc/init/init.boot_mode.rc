@@ -6,5 +6,5 @@ service boot_mode /vendor/bin/boot_mode
     oneshot
     seclabel u:r:boot_mode:s0
 
-on property:sys.bootmode.enable=1
+on property:vendor.mist.stock.sys.bootmode.enable=1
     start boot_mode

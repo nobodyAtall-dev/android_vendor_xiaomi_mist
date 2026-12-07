@@ -47,7 +47,7 @@ service ffbm_wifi /vendor/bin/ftmdaemon -n -dd
     group system vendor_qti_diag
     disabled
 
-on property:ro.factory_mode=1
+on property:ro.vendor.mist.stock.factory_mode=1
     chmod 6755 /system/xbin/su
     chmod 0664 /sys/class/drm/card0-DSI-1/hbm
     chown root system /data/local
