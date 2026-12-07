@@ -6588,7 +6588,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hardware.audio.effect-V2-ndk_mist",
-                "libtinyxml2",
+                "libtinyxml2_mist",
                 "libc++",
                 "libc",
                 "libm",

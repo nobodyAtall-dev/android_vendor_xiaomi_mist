@@ -72,10 +72,6 @@ on post-fs
     write /sys/block/dm-1/queue/read_ahead_kb 2048
     write /sys/block/dm-2/queue/read_ahead_kb 2048
 
-on post-fs-data && property:vendor.all.modules.ready=1
-    # Late attach SOCCP and start ADSP and CDSP
-    start start-subsys
-
 on property:vendor.all.modules.ready=1
    # Late attach SOCCP and start ADSP and CDSP
    start start-subsys
