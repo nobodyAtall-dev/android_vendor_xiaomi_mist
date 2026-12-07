@@ -88,16 +88,11 @@ case "$baseband" in
 
     if [ "$qspamodemvalue" = "enabled" ]; then
         case "$baseband" in
-            "svlte2a" | "csfb")
-              start qmiproxy
-            ;;
-            "sglte" | "sglte2" )
-              if [ "x$sgltecsfb" != "xtrue" ]; then
-                  start qmiproxy
-              else
-                  setprop persist.vendor.radio.voice.modem.index 0
-              fi
-            ;;
+            "sglte" | "sglte2")
+                if [ "x$sgltecsfb" = "xtrue" ]; then
+                    setprop persist.vendor.radio.voice.modem.index 0
+                fi
+                ;;
         esac
     else
         setprop ro.vendor.radio.noril yes
