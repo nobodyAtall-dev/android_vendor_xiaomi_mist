@@ -31,9 +31,6 @@ service check_keybox_factory /vendor/bin/check_keybox
     disabled
     seclabel u:r:check_keybox:s0
 
-on early-init
-    setprop ro.vendor.build.display.wtid ${ro.system.build.display.wtid}
-
 on property:persist.vendor.factory.log.level=*
     setprop persist.sys.factory.log.level ${persist.vendor.factory.log.level}
 
