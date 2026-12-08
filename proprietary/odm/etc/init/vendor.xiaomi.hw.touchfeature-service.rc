@@ -120,8 +120,6 @@ on boot
     chmod 0664 /sys/class/touch/touch_dev/touch_thp_ic_cmd
     chown system system /sys/class/touch/touch_dev/touch_thp_ic_cmd_data
     chmod 0664 /sys/class/touch/touch_dev/touch_thp_ic_cmd_data
-    wait /dev/kmsg
-    start touch-kmsg-init-sh
 on charger
     write /sys/class/touch/touch_dev/touch_doze_analysis 6
 
@@ -138,17 +136,3 @@ service touchfeature-service /odm/bin/hw/vendor.xiaomi.hw.touchfeature-service
 #    user root
 #    group system
 #    oneshot
-
-service panel-info-sh /system/vendor/bin/sh /odm/etc/init.panel_info.sh
-    class core
-    user root
-    group root system
-    oneshot
-    seclabel u:r:vendor_touch_init_shell:s0
-
-service touch-kmsg-init-sh /system/vendor/bin/sh /odm/etc/tp_kmsg_init.sh
-    user root
-    class main
-    group root system
-    oneshot
-    seclabel u:r:vendor_touch_init_shell:s0
