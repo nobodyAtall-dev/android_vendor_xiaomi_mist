@@ -33,6 +33,7 @@
 
 service vendor.cdsprpcd /vendor/bin/cdsprpcd rootpd cdsp
    class main
+   disabled
    user system
    group system
 
