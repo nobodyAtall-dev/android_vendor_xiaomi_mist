@@ -2599,6 +2599,7 @@ PRODUCT_PACKAGES += \
     CneApp \
     ConnectionSecurityService \
     IWlanService \
+    QtiTelephonyService \
     TimeService \
     TrustZoneAccessService \
     TxPwrAdmin \
