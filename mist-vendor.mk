@@ -2315,17 +2315,23 @@ PRODUCT_PACKAGES += \
     sensors.ssc \
     sensors.touch.detect \
     libaudiopreprocessing \
+    libbundleaidl_mist \
     libbundlewrapper \
     libdownmix \
+    libdownmixaidl_mist \
+    libdynamicsprocessingaidl_mist \
     libdynproc \
     libeffectproxy \
     libldnhncr \
+    libloudnessenhanceraidl_mist \
     libmisoundfx_aidl \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
+    libreverbaidl_mist \
     libreverbwrapper \
     libvisualizer \
+    libvisualizeraidl_mist \
     libvolumelistener \
     tms-cos-dl-common \
     tms-cos-dl-ree \
