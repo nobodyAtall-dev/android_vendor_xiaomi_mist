@@ -27,6 +27,4 @@ on property:vendor.camera.vm.dropcache=1
     write /proc/sys/vm/drop_caches 1
     setprop vendor.camera.vm.dropcache 0
 
-on property:vendor.camera.vm.status=*
-    exec u:r:vendor_qti_init_shell:s0 -- /vendor/bin/init.qti.cam.perfopt.sh
-
+# Leave camera VM tuning to the Lineage memory policy.
