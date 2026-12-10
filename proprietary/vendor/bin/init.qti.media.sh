@@ -106,8 +106,8 @@ case "$target" in
         ;;
     "parrot")
         setprop vendor.mm.target.enable.qcom_parser 0
-        case "$soc_hwid" in
-            568|602|581|582)
+        case "$(getprop ro.boot.product.vendor.sku):$soc_hwid" in
+            ravelin:*|*:568|*:602|*:581|*:582)
                 setprop vendor.media.target_variant "_ravelin"
                 if [ $build_codename -le "16" ]; then
                     setprop vendor.netflix.bsp_rev "Q4450-37037-1"
